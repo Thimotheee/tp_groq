@@ -1,0 +1,49 @@
+{
+  "groq_raw_response": {
+    "id": "chatcmpl-d833bb17-72fe-4060-b42c-d5400370d0be",
+    "object": "chat.completion",
+    "created": 1761314251,
+    "model": "openai/gpt-oss-120b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning": "We need to call the function price_extract with appropriate arguments. The phrase: \"Apple iPhone 15 à 999 USD.\" So product: \"Apple iPhone 15\", price: 999, currency: \"USD\". Use function.",
+          "tool_calls": [
+            {
+              "id": "fc_ec015e7c-04da-4e59-b3c8-e0298684a22b",
+              "type": "function",
+              "function": {
+                "name": "price_extract",
+                "arguments": "{\"currency\":\"USD\",\"price\":999,\"product\":\"Apple iPhone 15\"}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "queue_time": 0.033730648,
+      "prompt_tokens": 186,
+      "prompt_time": 0.007806268,
+      "completion_tokens": 95,
+      "completion_time": 0.22961248,
+      "total_tokens": 281,
+      "total_time": 0.237418748
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_4867cb64c5",
+    "x_groq": {
+      "id": "req_01k8b858wye8qt3034mm2j0ybe"
+    },
+    "service_tier": "on_demand"
+  },
+  "groq_extracted_json": {
+    "currency": "USD",
+    "price": 999,
+    "product": "Apple iPhone 15"
+  }
+}

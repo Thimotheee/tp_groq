@@ -1,0 +1,78 @@
+{
+  "json_object_mode": {
+    "raw_response": {
+      "id": "chatcmpl-0162e926-4788-4a4e-a826-33072c8a9dd9",
+      "object": "chat.completion",
+      "created": 1761314450,
+      "model": "openai/gpt-oss-120b",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"city\":\"Paris\",\"lat\":48.8566,\"lon\":2.3522}",
+            "reasoning": "The user asks in French: \"Donne un objet JSON avec {\"city\",\"lat\",\"lon\"} pour Paris.\" They want a JSON object with fields city, lat, lon for Paris. Provide compact JSON. Must be valid JSON. So something like {\"city\":\"Paris\",\"lat\":48.8566,\"lon\":2.3522}. Ensure compact (no spaces). Provide just JSON. Probably just output the JSON."
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "queue_time": 0.088172766,
+        "prompt_tokens": 111,
+        "prompt_time": 0.004627659,
+        "completion_tokens": 118,
+        "completion_time": 0.241933884,
+        "total_tokens": 229,
+        "total_time": 0.246561543
+      },
+      "usage_breakdown": null,
+      "system_fingerprint": "fp_490688312f",
+      "x_groq": {
+        "id": "req_01k8b8bb28fafrvw87752a2myn"
+      },
+      "service_tier": "on_demand"
+    },
+    "extracted_content": {
+      "city": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522
+    }
+  },
+  "text_mode": {
+    "raw_response": {
+      "id": "chatcmpl-942be3c0-d9ec-497c-9faf-b777a78020fe",
+      "object": "chat.completion",
+      "created": 1761314451,
+      "model": "openai/gpt-oss-120b",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "```json\n{\n  \"city\": \"Paris\",\n  \"lat\": 48.8566,\n  \"lon\": 2.3522\n}\n```",
+            "reasoning": "The user asks in French: \"Donne un objet JSON avec {\"city\",\"lat\",\"lon\"} pour Paris.\" They want a JSON object with fields city, lat, lon for Paris. Provide JSON. Should be something like {\"city\":\"Paris\",\"lat\":48.8566,\"lon\":2.3522}. Provide as code block."
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "queue_time": 0.006498272,
+        "prompt_tokens": 87,
+        "prompt_time": 0.003825914,
+        "completion_tokens": 112,
+        "completion_time": 0.254587964,
+        "total_tokens": 199,
+        "total_time": 0.258413878
+      },
+      "usage_breakdown": null,
+      "system_fingerprint": "fp_c5da83ab22",
+      "x_groq": {
+        "id": "req_01k8b8bbn0fbhazfqf5612prfd"
+      },
+      "service_tier": "on_demand"
+    },
+    "extracted_content": "```json\n{\n  \"city\": \"Paris\",\n  \"lat\": 48.8566,\n  \"lon\": 2.3522\n}\n```"
+  }
+}

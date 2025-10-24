@@ -1,0 +1,36 @@
+{
+  "raw_response": {
+    "id": "chatcmpl-3e3fa397-62a3-4c9c-867b-18967abf38e1",
+    "object": "chat.completion",
+    "created": 1761320158,
+    "model": "openai/gpt-oss-120b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "L'événement fondateur de l'IA est la conférence de Dartmouth en 1956, où John McCarthy a inventé le",
+          "reasoning": "The user asks in French: \"Quel est l'événement fondateur de l'IA, et quel type de technologie a provoqué le boom après 2010? Résumez en deux phrases.\" So answer: The founding event is the Dartmouth conference 1956 where John McCarthy coined the term AI. The boom after 2010 was driven by deep learning, especially neural networks powered by GPUs and big data. Provide two sentences in French."
+        },
+        "logprobs": null,
+        "finish_reason": "length"
+      }
+    ],
+    "usage": {
+      "queue_time": 0.071966053,
+      "prompt_tokens": 280,
+      "prompt_time": 0.012335651,
+      "completion_tokens": 128,
+      "completion_time": 0.271859956,
+      "total_tokens": 408,
+      "total_time": 0.284195607
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_db2a4a56cd",
+    "x_groq": {
+      "id": "req_01k8bdsh4df309d8d4ecpheb6e"
+    },
+    "service_tier": "on_demand"
+  },
+  "extracted_content": "L'événement fondateur de l'IA est la conférence de Dartmouth en 1956, où John McCarthy a inventé le"
+}

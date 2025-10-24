@@ -1,0 +1,49 @@
+{
+  "raw_response": {
+    "id": "chatcmpl-87bd442d-958a-4643-8973-4dbbee95f49d",
+    "object": "chat.completion",
+    "created": 1761317940,
+    "model": "openai/gpt-oss-120b",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "reasoning": "We need to call the function price_extract with appropriate arguments: product \"Google Pixel 8 Pro\", price 899, currency \"EUR\". Use function call.",
+          "tool_calls": [
+            {
+              "id": "fc_2afdaaf2-8562-4d85-b6a9-cbbdad5189e1",
+              "type": "function",
+              "function": {
+                "name": "price_extract",
+                "arguments": "{\"currency\":\"EUR\",\"price\":899,\"product\":\"Google Pixel 8 Pro\"}"
+              }
+            }
+          ]
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "queue_time": 0.102177461,
+      "prompt_tokens": 182,
+      "prompt_time": 0.028980255,
+      "completion_tokens": 78,
+      "completion_time": 0.165244726,
+      "total_tokens": 260,
+      "total_time": 0.194224981
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_029931c09b",
+    "x_groq": {
+      "id": "req_01k8bbnvezewrsp4nmr3890ydy"
+    },
+    "service_tier": "on_demand"
+  },
+  "extracted_json": {
+    "currency": "EUR",
+    "price": 899,
+    "product": "Google Pixel 8 Pro"
+  }
+}
