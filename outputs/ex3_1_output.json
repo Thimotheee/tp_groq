@@ -1,36 +1,108 @@
-{
-  "raw_response": {
-    "id": "chatcmpl-3e3fa397-62a3-4c9c-867b-18967abf38e1",
-    "object": "chat.completion",
-    "created": 1761320158,
-    "model": "openai/gpt-oss-120b",
-    "choices": [
-      {
-        "index": 0,
-        "message": {
-          "role": "assistant",
-          "content": "L'événement fondateur de l'IA est la conférence de Dartmouth en 1956, où John McCarthy a inventé le",
-          "reasoning": "The user asks in French: \"Quel est l'événement fondateur de l'IA, et quel type de technologie a provoqué le boom après 2010? Résumez en deux phrases.\" So answer: The founding event is the Dartmouth conference 1956 where John McCarthy coined the term AI. The boom after 2010 was driven by deep learning, especially neural networks powered by GPUs and big data. Provide two sentences in French."
-        },
-        "logprobs": null,
-        "finish_reason": "length"
-      }
-    ],
-    "usage": {
-      "queue_time": 0.071966053,
-      "prompt_tokens": 280,
-      "prompt_time": 0.012335651,
-      "completion_tokens": 128,
-      "completion_time": 0.271859956,
-      "total_tokens": 408,
-      "total_time": 0.284195607
-    },
-    "usage_breakdown": null,
-    "system_fingerprint": "fp_db2a4a56cd",
-    "x_groq": {
-      "id": "req_01k8bdsh4df309d8d4ecpheb6e"
-    },
-    "service_tier": "on_demand"
+[
+  {
+    "reasoning_format": "raw",
+    "response": {
+      "id": "chatcmpl-b9861d71-6d3f-4dfe-996d-81547bb4be60",
+      "object": "chat.completion",
+      "created": 1762180538,
+      "model": "qwen/qwen3-32b",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "<think>\nOkay, let's tackle this question. The user is asking about the founding event of AI and the technology that caused the boom after 2010, with a summary in two sentences. \n\nFirst, the founding event. I remember that AI as a field was officially founded in 1956 at the Dartmouth Conference. That's a standard answer. They had some key figures like McCarthy, Minsky, etc., and they coined the term AI there.\n\nNext, the technology responsible for the boom after 2010. That's probably deep learning. But why 2010? Well, there's been a big push in deep learning techniques, especially with neural networks. The success of AlexNet in 2012 comes to mind for image recognition, which was a big milestone. Also, the availability of big data and the improvements in GPU computing power post-2010 allowed these models to be trained effectively. So the key tech is deep learning with neural networks, powered by GPUs and big data.\n\nNeed to make sure the two sentences are concise. First, mention the Dartmouth meeting. Second, the deep learning revolution with GPU and big data. Check if there's any other tech I might be missing, but deep learning seems right. Maybe also mention specific applications like CNNs or RNNs, but the user wants a summary. Keep it simple.\n</think>\n\nL'événement fondateur de l'IA est la conférence de Dartmouth en 1956, où le terme \"intelligence artificielle\" a été officiellement adopté et des recherches systématiques ont commencé. Après 2010, le boom a été déclenché par l'émergence du **deep learning**, combiné à la disponibilité de grosses quantités de données et à des puces GPU puissantes, permettant d'entraîner des réseaux de neurones profonds avec une efficacité sans précédent."
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "queue_time": 0.10200795,
+        "prompt_tokens": 50,
+        "prompt_time": 0.002740525,
+        "completion_tokens": 419,
+        "completion_time": 1.045174999,
+        "total_tokens": 469,
+        "total_time": 1.047915524
+      },
+      "usage_breakdown": null,
+      "system_fingerprint": "fp_fbaaebd3ce",
+      "x_groq": {
+        "id": "req_01k952a79cey1vgkpnjq469519"
+      },
+      "service_tier": "on_demand"
+    }
   },
-  "extracted_content": "L'événement fondateur de l'IA est la conférence de Dartmouth en 1956, où John McCarthy a inventé le"
-}
+  {
+    "reasoning_format": "parsed",
+    "response": {
+      "id": "chatcmpl-9f914c57-10e3-44f4-8cfb-7eaa11615704",
+      "object": "chat.completion",
+      "created": 1762180540,
+      "model": "qwen/qwen3-32b",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "L'événement fondateur de l'intelligence artificielle (IA) est la **conférence de Dartmouth en 1956**, où le terme fut officialisé et les fondations théoriques posées. Le boom de l'IA après 2010 a été déclenché par l'essor du **deep learning**, alimenté par les données massives, les calculateurs GPU puissants et des algorithmes comme les réseaux de neurones profonds (CNN/RNN), permettant des avancées exponentielles en vision, language et prédiction.",
+            "reasoning": "Okay, the user is asking for the founding event of AI and the technology that caused a boom after 2010. Let me start by recalling key moments in AI history.\n\nThe founding event—if that's referring to the birth of AI as a field—would be the Dartmouth Conference in 1956. That's when AI was officially established, right? John McCarthy coined the term \"artificial intelligence\" there. Then, for the boom after 2010, I need to think about the technological advancements. Deep learning comes to mind, especially with the success of neural networks and big data. The availability of large datasets and improved hardware like GPUs made the training of these models feasible. Also, breakthroughs like AlexNet in 2012 using CNNs for image recognition really sparked the boom.\n\nWait, should I mention GPU computing or cloud infrastructure as part of the tech? Maybe, but the user probably wants a concise answer. The key points are deep learning and the factors enabling it. Let me check if there's a consensus on the founding event. Yes, Dartmouth Conference is definitely the standard answer. For the second part, deep learning is the main driver, facilitated by big data and computational power. Need to make sure the summary is two sentences, so I'll combine those elements succinctly.\n"
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "queue_time": 0.101313432,
+        "prompt_tokens": 50,
+        "prompt_time": 0.002287489,
+        "completion_tokens": 405,
+        "completion_time": 0.892060578,
+        "total_tokens": 455,
+        "total_time": 0.894348067
+      },
+      "usage_breakdown": null,
+      "system_fingerprint": "fp_fbaaebd3ce",
+      "x_groq": {
+        "id": "req_01k952a8mef3rbtc4ezk26ztda"
+      },
+      "service_tier": "on_demand"
+    }
+  },
+  {
+    "reasoning_format": "hidden",
+    "response": {
+      "id": "chatcmpl-bd9fea3a-383f-4a56-ab67-023001312ef6",
+      "object": "chat.completion",
+      "created": 1762180541,
+      "model": "qwen/qwen3-32b",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "L'événement fondateur de l'IA est le **Congrès de Dartmouth en 1956**, où le terme \"intelligentsia artificielle\" a été officialisé. Après 2010, le boom s'est accéléré grâce à **l'apprentissage profond (deep learning)**, alimenté par des jeux de données massifs, la puissance calculatoire des GPU, et des architectures neurales avancées comme les réseaux de neurones convolutifs (CNN) et transformateurs."
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "queue_time": 0.037856884,
+        "prompt_tokens": 50,
+        "prompt_time": 0.002431563,
+        "completion_tokens": 365,
+        "completion_time": 0.881972571,
+        "total_tokens": 415,
+        "total_time": 0.884404134
+      },
+      "usage_breakdown": null,
+      "system_fingerprint": "fp_78ac7f3229",
+      "x_groq": {
+        "id": "req_01k952a9tjeygs4rgtbhwz8nab"
+      },
+      "service_tier": "on_demand"
+    }
+  }
+]

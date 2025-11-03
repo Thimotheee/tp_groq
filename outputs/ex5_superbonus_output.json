@@ -1,0 +1,5 @@
+{
+  "groq_error": "424 Client Error: Failed Dependency for url: https://api.groq.com/openai/v1/chat/completions",
+  "status": 424,
+  "body": "{\"error\":{\"message\":\"Error retrieving tool list from MCP server: '' Http status code: 308 (Permanent Redirect)\",\"type\":\"external_connector_error\",\"param\":\"tools\",\"code\":\"http_error\"}}\n"
+}

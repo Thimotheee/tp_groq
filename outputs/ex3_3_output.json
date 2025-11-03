@@ -1,36 +1,45 @@
-{
-  "raw_response": {
-    "id": "chatcmpl-932acbc9-f735-45de-9f66-eff2def2169d",
-    "object": "chat.completion",
-    "created": 1761320510,
-    "model": "openai/gpt-oss-120b",
-    "choices": [
-      {
-        "index": 0,
-        "message": {
-          "role": "assistant",
-          "content": "Selon le document :\n\n- **Phase Alpha** : elle doit être terminée **avant le 15 décembre 2025**.  \n- **Phase Beta** : elle débute après la fin de l’Alpha et doit être livrée **au plus tard le 15 février 2026**.",
-          "reasoning": "The user asks in French: \"According to the document, what is the deadline for Phase Beta and when must Alpha be completed?\" The developer message gave the info: Alpha must be finished before Dec 15, 2025. Beta must be delivered no later than Feb 15, 2026. So answer accordingly."
-        },
-        "logprobs": null,
-        "finish_reason": "stop"
-      }
-    ],
-    "usage": {
-      "queue_time": 0.08528834,
-      "prompt_tokens": 169,
-      "prompt_time": 0.006796721,
-      "completion_tokens": 144,
-      "completion_time": 0.308843664,
-      "total_tokens": 313,
-      "total_time": 0.315640385
-    },
-    "usage_breakdown": null,
-    "system_fingerprint": "fp_09abe4d7e3",
-    "x_groq": {
-      "id": "req_01k8be48zdefks3xz0v1370axx"
-    },
-    "service_tier": "on_demand"
+[
+  {
+    "test": "raw + json_object",
+    "response": {
+      "groq_error": "400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions",
+      "status": 400,
+      "body": "{\"error\":{\"message\":\"`reasoning_format` must be set to `hidden` or `parsed` when json mode is enabled\",\"type\":\"invalid_request_error\"}}\n"
+    }
   },
-  "extracted_content": "Selon le document :\n\n- **Phase Alpha** : elle doit être terminée **avant le 15 décembre 2025**.  \n- **Phase Beta** : elle débute après la fin de l’Alpha et doit être livrée **au plus tard le 15 février 2026**."
-}
+  {
+    "test": "hidden + json_object",
+    "response": {
+      "id": "chatcmpl-68e0e262-56f8-42b3-8277-c52538b011de",
+      "object": "chat.completion",
+      "created": 1762181080,
+      "model": "qwen/qwen3-32b",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"a\":1}"
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "queue_time": 0.072016178,
+        "prompt_tokens": 27,
+        "prompt_time": 0.000913971,
+        "completion_tokens": 111,
+        "completion_time": 0.236347717,
+        "total_tokens": 138,
+        "total_time": 0.237261688
+      },
+      "usage_breakdown": null,
+      "system_fingerprint": "fp_228bd8fb0d",
+      "x_groq": {
+        "id": "req_01k952tsjdfy6sdhnp83byv4m0"
+      },
+      "service_tier": "on_demand"
+    }
+  }
+]
